@@ -192,7 +192,7 @@ const jsonLd = {
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Розробка веб-застосунків", "url": `${SITE_URL}/web-app-development` } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Автоматизація бізнесу через n8n та AI", "url": `${SITE_URL}/n8n-automation` } },
           { "@type": "Offer", "price": "150", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "Розробка Telegram-ботів і Mini Apps", "url": `${SITE_URL}/telegram-bot-development` } },
-          { "@type": "Offer", "price": "800", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "CRM, адмін-панелі та інтеграції", "url": `${SITE_URL}/crm-admin-panel` } }
+          { "@type": "Offer", "price": "400", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "CRM, адмін-панелі та інтеграції", "url": `${SITE_URL}/crm-admin-panel` } }
         ]
       }
     }
