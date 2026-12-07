@@ -99,7 +99,7 @@ export const metadata: Metadata = {
     locale: "uk_UA",
     images: [
       {
-        url: `${SITE_URL}/preview.png`,
+        url: `${SITE_URL}/share-cover.jpg`,
         width: 1200,
         height: 630,
         alt: "Lutiy Digital — Fullstack & Automation Studio",
@@ -112,7 +112,7 @@ export const metadata: Metadata = {
     description:
       "Розробка сайтів, лендінгів, інтернет-магазинів і веб-застосунків під ключ від $125. SEO з першого дня, інтеграції з CRM, автоматизація n8n та AI. Київ, Біла Церква, вся Україна.",
     creator: "@yevhenii_liutyi",
-    images: [`${SITE_URL}/preview.png`],
+    images: [`${SITE_URL}/share-cover.jpg`],
   },
   icons: {
     icon: [
@@ -159,7 +159,7 @@ const jsonLd = {
       "name": "Lutiy Digital",
       "url": SITE_URL,
       "logo": `${SITE_URL}/favicon.png`,
-      "image": `${SITE_URL}/preview.png`,
+      "image": `${SITE_URL}/share-cover.jpg`,
       "description": "Розробка сайтів під ключ, лендінгів, інтернет-магазинів, веб-застосунків, чат-ботів та автоматизація бізнес-процесів (n8n, AI) для бізнесу в Києві, Білій Церкві та по всій Україні.",
       "priceRange": "від $125",
       "founder": {

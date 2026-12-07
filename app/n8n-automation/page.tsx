@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
       type: "website",
       images: [
         {
-          url: `${SITE_URL}/og-image.png`,
+          url: `${SITE_URL}/share-cover.jpg`,
           width: 1200,
           height: 630,
           alt: service.title,
@@ -34,7 +34,7 @@ export async function generateMetadata(): Promise<Metadata> {
       card: "summary_large_image",
       title: service.seoTitle,
       description: service.seoDescription,
-      images: [`${SITE_URL}/og-image.png`],
+      images: [`${SITE_URL}/share-cover.jpg`],
     },
   };
 }
