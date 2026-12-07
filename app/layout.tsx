@@ -26,11 +26,11 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.agency-hella.s
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Створення сайтів під ключ — Київ, Біла Церква | Lutiy Digital",
+    default: "Lutiy Digital — сайти, Telegram-боти, CRM та автоматизація бізнесу",
     template: "%s | Lutiy Digital",
   },
   description:
-    "Розробка сайтів, лендінгів, інтернет-магазинів і веб-застосунків під ключ від $125. SEO з першого дня, інтеграції з CRM, автоматизація n8n та AI. Київ, Біла Церква, вся Україна.",
+    "Створюємо цифрові продукти для бізнесу: сайти та інтернет-магазини, Telegram-боти й Mini Apps, CRM і адмін-панелі, автоматизацію процесів з AI. Від ідеї до запуску — разом із вами.",
   keywords: [
     "fullstack developer",
     "web developer ukraine",
@@ -93,24 +93,24 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: "Lutiy Digital",
-    title: "Створення сайтів під ключ — Київ, Біла Церква | Lutiy Digital",
+    title: "Lutiy Digital — створимо ваш цифровий продукт разом",
     description:
-      "Розробка сайтів, лендінгів, інтернет-магазинів і веб-застосунків під ключ від $125. SEO з першого дня, інтеграції з CRM, автоматизація n8n та AI. Київ, Біла Церква, вся Україна.",
+      "Сайти, Telegram-боти та Mini Apps, CRM і автоматизація, що приводять клієнтів і економлять ваш час. Від ідеї до запуску.",
     locale: "uk_UA",
     images: [
       {
         url: `${SITE_URL}/share-cover.jpg`,
         width: 1200,
         height: 630,
-        alt: "Lutiy Digital — Fullstack & Automation Studio",
+        alt: "Lutiy Digital — розробка сайтів, Telegram-ботів, CRM та автоматизації",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Створення сайтів під ключ — Київ, Біла Церква | Lutiy Digital",
+    title: "Lutiy Digital — створимо ваш цифровий продукт разом",
     description:
-      "Розробка сайтів, лендінгів, інтернет-магазинів і веб-застосунків під ключ від $125. SEO з першого дня, інтеграції з CRM, автоматизація n8n та AI. Київ, Біла Церква, вся Україна.",
+      "Сайти, Telegram-боти та Mini Apps, CRM і автоматизація, що приводять клієнтів і економлять ваш час. Від ідеї до запуску.",
     creator: "@yevhenii_liutyi",
     images: [`${SITE_URL}/share-cover.jpg`],
   },
@@ -160,7 +160,7 @@ const jsonLd = {
       "url": SITE_URL,
       "logo": `${SITE_URL}/favicon.png`,
       "image": `${SITE_URL}/share-cover.jpg`,
-      "description": "Розробка сайтів під ключ, лендінгів, інтернет-магазинів, веб-застосунків, чат-ботів та автоматизація бізнес-процесів (n8n, AI) для бізнесу в Києві, Білій Церкві та по всій Україні.",
+      "description": "Студія розробки цифрових продуктів: сайти та інтернет-магазини, Telegram-боти й Mini Apps, CRM і адмін-панелі, інтеграції та автоматизація бізнес-процесів з AI. Працюємо з бізнесом у Києві, Білій Церкві та по всій Україні.",
       "priceRange": "від $125",
       "founder": {
         "@type": "Person",
@@ -190,7 +190,9 @@ const jsonLd = {
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Створення сайтів у Києві", "url": `${SITE_URL}/stvorennya-saitiv-kyiv` } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Створення сайтів у Білій Церкві", "url": `${SITE_URL}/stvorennya-saitiv-bila-tserkva` } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Розробка веб-застосунків", "url": `${SITE_URL}/web-app-development` } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Автоматизація бізнесу через n8n та AI", "url": `${SITE_URL}/n8n-automation` } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Автоматизація бізнесу через n8n та AI", "url": `${SITE_URL}/n8n-automation` } },
+          { "@type": "Offer", "price": "150", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "Розробка Telegram-ботів і Mini Apps", "url": `${SITE_URL}/telegram-bot-development` } },
+          { "@type": "Offer", "price": "800", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "CRM, адмін-панелі та інтеграції", "url": `${SITE_URL}/crm-admin-panel` } }
         ]
       }
     }

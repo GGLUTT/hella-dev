@@ -208,6 +208,8 @@ export default function Services() {
                 { href: "/landing-page", ua: "Розробка Landing Page", en: "Landing page development" },
                 { href: "/web-app-development", ua: "Розробка веб-застосунків", en: "Web app development" },
                 { href: "/n8n-automation", ua: "Автоматизація n8n та AI", en: "n8n & AI automation" },
+                { href: "/telegram-bot-development", ua: "Telegram-боти та Mini Apps", en: "Telegram bots & Mini Apps" },
+                { href: "/crm-admin-panel", ua: "CRM, адмін-панелі, інтеграції", en: "CRM, admin panels, integrations" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link

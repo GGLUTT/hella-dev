@@ -31,7 +31,7 @@ export default function Hero() {
   });
 
   // Line 1 rolls through what we build; line 2 is static.
-  const rotating = t("Сайти.|Боти.|Магазини.|Автоматизація.", "Websites.|Bots.|Stores.|Automation.").split("|");
+  const rotating = t("Сайти.|Боти.|Mini Apps.|Магазини.|Автоматизація.", "Websites.|Bots.|Mini Apps.|Stores.|Automation.").split("|");
   const line2: { word: string; outline?: boolean }[] = [
     { word: "AI." },
     { word: "CRM.", outline: true },
@@ -95,8 +95,8 @@ export default function Hero() {
         >
           <span className="sr-only">
             {t(
-              "Розробка сайтів, чат-ботів, інтернет-магазинів, автоматизації, AI, CRM та SEO — Lutiy Digital",
-              "Websites, bots, online stores, automation, AI, CRM and SEO — Lutiy Digital"
+              "Розробка сайтів, Telegram-ботів і Mini Apps, інтернет-магазинів, CRM та автоматизації бізнесу — Lutiy Digital",
+              "Websites, Telegram bots & Mini Apps, online stores, CRM and business automation — Lutiy Digital"
             )}
           </span>
           <span aria-hidden className="relative flex items-start">
@@ -140,7 +140,7 @@ export default function Hero() {
               {t("10+ запущених проєктів", "10+ projects shipped")}
             </div>
             <div className="text-xs text-white/45">
-              {t("Лендінги, магазини, SaaS, автоматизації", "Landings, stores, SaaS, automations")}
+              {t("Сайти, боти, CRM, автоматизації", "Sites, bots, CRM, automations")}
             </div>
           </div>
         </motion.div>
@@ -152,8 +152,8 @@ export default function Hero() {
             className="max-w-md text-[15px] leading-relaxed text-white/60 md:text-base"
           >
             {t(
-              "Розробляємо сайти, інтернет-магазини, CRM та веб-застосунки, впроваджуємо AI й автоматизації на n8n — швидко, з SEO з першого дня й під ваші заявки.",
-              "We build websites, online stores, CRMs and web apps, and roll out AI and n8n automations — fast, SEO-ready from day one and built to bring you leads."
+              "Створюємо цифрові продукти під ваш бізнес: сайти й магазини, Telegram-боти та Mini Apps, CRM і автоматизації з AI. Залучаємо клієнтів і забираємо рутину — від ідеї до запуску разом із вами.",
+              "We build digital products for your business: websites and stores, Telegram bots and Mini Apps, CRM and AI automations. More clients, less routine — from idea to launch, together."
             )}
           </motion.p>
           <motion.div {...anim(0.65)} className="mt-6 flex items-center gap-2">

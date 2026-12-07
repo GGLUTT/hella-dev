@@ -27,6 +27,8 @@ const serviceLinks = [
   { href: "/landing-page", ua: "Розробка Landing Page", en: "Landing page development" },
   { href: "/web-app-development", ua: "Розробка веб-застосунків", en: "Web application development" },
   { href: "/n8n-automation", ua: "Автоматизація n8n", en: "n8n automation" },
+  { href: "/telegram-bot-development", ua: "Telegram-боти та Mini Apps", en: "Telegram bots & Mini Apps" },
+  { href: "/crm-admin-panel", ua: "CRM та адмін-панелі", en: "CRM & admin panels" },
 ];
 
 const container: Variants = {
